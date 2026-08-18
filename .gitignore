@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.vercel/
+.edge-test/
+*.log
+
+# Copias originales; los archivos usados por la web están en public/
+/*.ogg
+/Cute cats.jpg
